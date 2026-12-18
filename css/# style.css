@@ -1,0 +1,685 @@
+* ========================================
+   1. GENERAL STYLES
+   All Pages
+======================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f8fc;
+    color: #243447;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #163b65;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+nav {
+    background-color: #245b8f;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #163b65;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+footer {
+    background-color: #163b65;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ========================================
+   2. HOME PAGE CSS
+======================================== */
+
+.welcome-section {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.welcome-section h2 {
+    color: #163b65;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    line-height: 1.8;
+}
+
+.explore-section {
+    margin-bottom: 35px;
+}
+
+.explore-section h2 {
+    color: #163b65;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.home-grid,
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.home-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.home-card:hover {
+    transform: translateY(-5px);
+}
+
+.home-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.home-card h3 {
+    color: #163b65;
+    margin-bottom: 10px;
+}
+
+.home-card p {
+    line-height: 1.7;
+}
+
+.home-card a {
+    display: inline-block;
+    margin-top: 12px;
+    background-color: #245b8f;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.home-card a:hover {
+    background-color: #163b65;
+}
+
+
+/* ========================================
+   3. HISTORY PAGE CSS
+======================================== */
+
+.history-intro {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.history-label {
+    color: #245b8f;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.history-intro h2 {
+    color: #163b65;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.history-intro p,
+.history-section p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.history-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.history-section h2 {
+    color: #163b65;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.history-section > img {
+    width: 85%;
+    max-width: 750px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.history-card {
+    background-color: #f4f8fc;
+    padding: 25px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.history-card:hover {
+    transform: translateY(-5px);
+}
+
+.history-card h3 {
+    color: #163b65;
+    margin-bottom: 12px;
+}
+
+.history-timeline {
+    border-left: 4px solid #245b8f;
+    padding-left: 25px;
+    margin: 20px;
+}
+
+.timeline-item {
+    margin-bottom: 25px;
+}
+
+.timeline-item h3 {
+    color: #245b8f;
+    margin-bottom: 8px;
+}
+
+.timeline-item p {
+    line-height: 1.7;
+}
+
+.history-message {
+    background-color: #e5eff8;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 35px 0;
+}
+
+.history-message h2 {
+    color: #163b65;
+    margin-bottom: 15px;
+}
+
+.history-message p {
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   4. EDUCATION PAGE CSS
+======================================== */
+
+.school-intro {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.school-label {
+    color: #245b8f;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.school-intro h2 {
+    color: #163b65;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.school-intro p {
+    line-height: 1.8;
+}
+
+.education-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.education-content h2 {
+    color: #163b65;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.education-content > img {
+    width: 85%;
+    max-width: 750px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.education-content p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.education-card {
+    background-color: #f4f8fc;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+}
+
+.education-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.education-card h3 {
+    color: #163b65;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    line-height: 1.7;
+}
+
+.school-message {
+    background-color: #e5eff8;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 35px 0;
+}
+
+.school-message h2 {
+    color: #163b65;
+    margin-bottom: 15px;
+}
+
+.school-message p {
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   5. CULTURE PAGE CSS
+======================================== */
+
+.culture-intro {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.culture-label {
+    color: #245b8f;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.culture-intro h2 {
+    color: #163b65;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.culture-intro p {
+    line-height: 1.8;
+}
+
+.culture-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.culture-content h2 {
+    color: #163b65;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.culture-content > img {
+    width: 85%;
+    max-width: 750px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.culture-content p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.culture-card {
+    background-color: #f4f8fc;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.culture-card:hover {
+    transform: translateY(-5px);
+}
+
+.culture-symbol {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.culture-card h3 {
+    color: #163b65;
+    margin-bottom: 12px;
+}
+
+.culture-card p {
+    line-height: 1.7;
+}
+
+.culture-message {
+    background-color: #e5eff8;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 35px 0;
+}
+
+.culture-message h2 {
+    color: #163b65;
+    margin-bottom: 15px;
+}
+
+.culture-message p {
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   6. ADVOCACY PAGE CSS
+======================================== */
+
+.advocacy-intro {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.advocacy-label {
+    color: #245b8f;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.advocacy-intro h2 {
+    color: #163b65;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.advocacy-intro p {
+    line-height: 1.8;
+}
+
+.advocacy-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.advocacy-content h2 {
+    color: #163b65;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.advocacy-content > img {
+    width: 85%;
+    max-width: 750px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.advocacy-content p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.advocacy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.advocacy-card {
+    background-color: #f4f8fc;
+    padding: 25px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.advocacy-card:hover {
+    transform: translateY(-5px);
+}
+
+.advocacy-card h3 {
+    color: #163b65;
+    margin-bottom: 12px;
+}
+
+.advocacy-card p {
+    line-height: 1.7;
+}
+
+.advocacy-message {
+    background-color: #e5eff8;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 35px 0;
+}
+
+.advocacy-message h2 {
+    color: #163b65;
+    margin-bottom: 15px;
+}
+
+.advocacy-message p {
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+   TABLET AND MOBILE
+======================================== */
+
+/* TABLET */
+
+@media screen and (max-width: 900px) {
+
+    .history-grid,
+    .education-grid,
+    .culture-grid,
+    .advocacy-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 7px;
+    }
+
+    .home-grid,
+    .home-cards,
+    .history-grid,
+    .education-grid,
+    .culture-grid,
+    .advocacy-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section,
+    .history-intro,
+    .history-section,
+    .school-intro,
+    .education-content,
+    .culture-intro,
+    .culture-content,
+    .advocacy-intro,
+    .advocacy-content {
+        padding: 20px;
+    }
+
+    .welcome-section h2,
+    .history-intro h2,
+    .school-intro h2,
+    .culture-intro h2,
+    .advocacy-intro h2 {
+        font-size: 24px;
+    }
+
+    .history-message,
+    .school-message,
+    .culture-message,
+    .advocacy-message {
+        padding: 25px;
+    }
+
+    .history-timeline {
+        margin: 15px 5px;
+        padding-left: 18px;
+    }
+
+    .home-card img,
+    .education-card img {
+        height: auto;
+    }
+}
